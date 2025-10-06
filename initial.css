@@ -1,0 +1,45 @@
+
+        h1{
+            color:red;
+            font-size:50px;
+            text-align:center;
+        }
+        
+        p{
+            color:rgb(0, 255, 76);
+            font-size:30px;
+            text-align:left;
+        }
+        #secondheading{
+            color:yellow;
+            text-align:center;
+            font-size:60px;
+        }
+
+        #secondparagraph{
+            color:gray;
+            text-align:right;
+        }
+        *{ 
+            MARGIN:20;
+            PADDING:20;
+        }
+        
+        a:hover{
+            color:yellow;
+        }
+        input:focus{
+            border:50px solid yellow;
+            margin:100;
+            padding:50;
+        }
+        p::first-letter{
+            font-size:30px;
+            color:blueviolet;
+        }
+        p::after{
+            content:"🫠";
+        }
+        p::before{
+            content:"🙏"
+        }

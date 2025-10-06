@@ -1,0 +1,9 @@
+p{
+    color:red;
+   text-decoration: underline dotted;
+   text-transform:calc(10px);
+   font-size:20px;
+   line-height: 2;
+   letter-spacing: 3px;
+   word-spacing:2px ;
+}
